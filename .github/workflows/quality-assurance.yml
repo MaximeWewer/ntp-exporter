@@ -225,6 +225,6 @@ jobs:
         # no artifact/code scanning API when run locally with act; skipped when
         # an earlier step failed before Trivy produced the report
         if: ${{ !cancelled() && !env.ACT && hashFiles('trivy-results.sarif') != '' }}
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: 'trivy-results.sarif'
